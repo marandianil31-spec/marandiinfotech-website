@@ -1,112 +1,300 @@
-<!doctype html>
-<html lang="en">
+
+<!DOCTYPE html>
+<html lang="hi">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Santhali Johar Greeting Card</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santhali Johar Greeting | MARANDI INFOTECH</title>
+
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Ol+Chiki&family=Nunito:wght@500;700;800&display=swap');
-:root{--red:#c91520;--yellow:#ffd21c;--green:#39ff00}
-*{box-sizing:border-box}
-body{margin:0;background:#090909;color:#fff;font-family:Nunito,Arial,sans-serif;padding:18px}
-.wrap{max-width:520px;margin:auto}
-h1{font-size:22px;margin:8px 0 16px}
-.panel{background:#151515;border:1px solid #303030;border-radius:18px;padding:16px;margin-bottom:18px}
-label{display:block;color:#ddd;font-size:14px;margin:12px 0 6px}
-input,textarea,select{width:100%;background:#080808;color:#fff;border:1px solid #454545;border-radius:10px;padding:12px;font:inherit}
-textarea{min-height:72px;resize:vertical}
-button{border:0;border-radius:10px;padding:12px 18px;font-weight:800;font-size:15px;background:var(--red);color:#fff;margin-top:14px}
-button.secondary{background:#333;margin-left:8px}
-.status{color:#9bc9a2;font-size:13px;min-height:18px}
-.card{position:relative;width:100%;aspect-ratio:1/1.22;background:#000;overflow:hidden;padding:5.5% 7%;display:flex;flex-direction:column;align-items:center;text-align:center;border:1px solid #252525}
-.corner{position:absolute;width:12%;height:auto;color:var(--green);filter:drop-shadow(0 0 5px var(--green))}
-.tl{top:2%;left:2%}.tr{top:2%;right:2%}.bl{bottom:2%;left:2%}.br{bottom:2%;right:2%}
-.photo-ring{position:relative;width:67%;aspect-ratio:1;border-radius:50%;padding:2.6%;margin-top:1%;background:var(--red);border:5px solid #fff;box-shadow:0 0 0 3px #a9000b,0 0 0 6px #fff;z-index:1}
-.photo-ring:before{content:"";position:absolute;inset:3%;border:3px solid #fff;border-radius:50%;pointer-events:none}
-.photo{width:100%;height:100%;border-radius:50%;object-fit:cover;background:radial-gradient(#477b2d,#173016)}
-.johar{margin-top:-1%;z-index:2;width:90%;background:var(--red);padding:2.5% 1%;font-family:Georgia,serif;font-weight:bold;font-size:clamp(32px,9vw,55px);line-height:1.05;letter-spacing:1px;text-shadow:1px 2px #6c0000;clip-path:polygon(0 12%,8% 5%,15% 10%,24% 4%,35% 9%,45% 3%,56% 9%,67% 4%,78% 9%,89% 4%,100% 12%,98% 88%,89% 94%,78% 89%,67% 95%,56% 90%,45% 96%,35% 90%,24% 95%,15% 89%,8% 94%,0 87%)}
-.leaves{width:100%;height:35px;margin-top:0}
-.message{color:var(--yellow);font-family:'Noto Sans Ol Chiki',Nunito,sans-serif;font-size:clamp(17px,4.4vw,25px);font-weight:700;line-height:1.25;margin:1.5% 0 1%}
-.divider{width:70%;height:24px;margin:1% auto 2%}
-.dance{width:91%;height:auto;max-height:105px;margin-top:1%}
-.person{fill:#fff;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
-.redfill{fill:var(--red);stroke:#fff;stroke-width:2}
-.name{font-size:clamp(15px,4vw,22px);font-weight:800;margin-top:auto;padding-top:2%}
-.script{font-size:10px;letter-spacing:3px;color:#aaa;margin-top:4px}
-.credit{font-size:10px;color:#888;margin:3% 0 0}
-@media(min-width:520px){body{padding:24px}.card{padding-left:7%;padding-right:7%}}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px 10px;
+  background: #171717;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h2 {
+  color: #ff3333;
+  margin-bottom: 20px;
+}
+
+.controls {
+  max-width: 430px;
+  margin: 0 auto 25px;
+  padding: 18px;
+  background: #252525;
+  border: 1px solid #555;
+  border-radius: 12px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 7px 0;
+  border-radius: 7px;
+  border: 1px solid #aaa;
+  font-size: 16px;
+}
+
+button {
+  background: #d90000;
+  color: white;
+  border: 2px solid white;
+  padding: 12px 22px;
+  border-radius: 7px;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.poster {
+  width: min(100%, 480px);
+  aspect-ratio: 1 / 1;
+  margin: auto;
+  background: #050505;
+  border: 9px solid #e00000;
+  outline: 3px solid white;
+  outline-offset: -13px;
+  position: relative;
+  overflow: hidden;
+  padding: 28px 15px;
+}
+
+.poster::before,
+.poster::after {
+  content: "◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇";
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 22px;
+  color: white;
+  background: #c90000;
+  font-size: 17px;
+  letter-spacing: 4px;
+  overflow: hidden;
+}
+
+.poster::before { top: 0; }
+.poster::after { bottom: 0; }
+
+.side {
+  position: absolute;
+  top: 25px;
+  bottom: 25px;
+  width: 23px;
+  color: white;
+  background: #b90000;
+  border-left: 3px solid white;
+  border-right: 3px solid white;
+  writing-mode: vertical-rl;
+  font-size: 16px;
+  letter-spacing: 7px;
+  padding: 8px 2px;
+}
+
+.left { left: 0; }
+.right { right: 0; }
+
+.inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo-frame {
+  width: 62%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  padding: 12px;
+  background: repeating-conic-gradient(
+    white 0deg 10deg,
+    #e00000 10deg 20deg
+  );
+  border: 6px solid white;
+  box-shadow: 0 0 0 5px #d00000;
+  overflow: hidden;
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  background: white;
+}
+
+.banner {
+  width: 88%;
+  margin-top: 12px;
+  padding: 12px 5px;
+  color: white;
+  background: #c90000;
+  border-top: 4px double white;
+  border-bottom: 4px double white;
+  font-size: clamp(28px, 8vw, 48px);
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.name {
+  color: #ffdf00;
+  font-size: 21px;
+  font-weight: bold;
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+
+.message {
+  color: #ffdf00;
+  font-size: 17px;
+  margin-top: 5px;
+  max-width: 90%;
+  overflow-wrap: anywhere;
+}
+
+.decor {
+  color: white;
+  font-size: 25px;
+  margin: 5px;
+}
+
+.footer {
+  color: white;
+  font-size: 11px;
+  margin-top: auto;
+  padding-bottom: 5px;
+}
+
+@media (max-width: 360px) {
+  .poster { padding: 24px 10px; }
+  .photo-frame { width: 58%; }
+}
 </style>
 </head>
+
 <body>
-<div class="wrap">
-  <section class="panel">
-    <h1>Santhali Johar Greeting</h1>
-    <label for="photoInput">Upload your photo</label>
-    <input id="photoInput" type="file" accept="image/*">
-    <label for="nameInput">Your name</label>
-    <input id="nameInput" maxlength="40" placeholder="Your Name" value="Your Name">
-    <label for="messageInput">Greeting message (keep exactly as typed)</label>
-    <textarea id="messageInput" placeholder="Type your Ol Chiki / Roman Santhali message">ᱡᱚᱦᱟᱨ ᱥᱟᱱᱛᱟᱲ ᱫᱤᱥᱚᱢ!</textarea>
-    <label for="scriptInput">Script label</label>
-    <select id="scriptInput"><option>OL CHIKI</option><option>ROMAN SANTHALI</option><option>HINDI</option><option>ENGLISH</option></select>
-    <button id="updateBtn">Update preview</button><button class="secondary" id="clearBtn" type="button">Clear</button>
-    <div class="status" id="status" aria-live="polite"></div>
-  </section>
-  <section class="panel">
-    <h1>Greeting preview</h1>
-    <div class="card" id="greetingCard">
-      <svg class="corner tl" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><circle cx="50" cy="50" r="34"/><path d="M50 3V97M3 50H97M20 20L80 80M80 20L20 80M50 15L62 43L91 50L62 58L50 86L38 58L9 50L38 43Z"/></g></svg>
-      <svg class="corner tr" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><circle cx="50" cy="50" r="34"/><path d="M50 3V97M3 50H97M20 20L80 80M80 20L20 80M50 15L62 43L91 50L62 58L50 86L38 58L9 50L38 43Z"/></g></svg>
-      <svg class="corner bl" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><circle cx="50" cy="50" r="34"/><path d="M50 3V97M3 50H97M20 20L80 80M80 20L20 80M50 15L62 43L91 50L62 58L50 86L38 58L9 50L38 43Z"/></g></svg>
-      <svg class="corner br" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><circle cx="50" cy="50" r="34"/><path d="M50 3V97M3 50H97M20 20L80 80M80 20L20 80M50 15L62 43L91 50L62 58L50 86L38 58L9 50L38 43Z"/></g></svg>
-      <div class="photo-ring"><img class="photo" id="previewPhoto" alt="Selected portrait"></div>
-      <div class="johar">JOHAR!</div>
-      <svg class="leaves" viewBox="0 0 500 55" aria-hidden="true"><g fill="#ffd21c" stroke="#fff" stroke-width="2"><path d="M20 44Q65 4 120 20Q80 32 45 50Z"/><path d="M55 12Q85 0 102 25Q73 26 55 12Z"/><path d="M480 44Q435 4 380 20Q420 32 455 50Z"/><path d="M445 12Q415 0 398 25Q427 26 445 12Z"/></g></svg>
-      <div class="message" id="previewMessage">ᱡᱚᱦᱟᱨ ᱥᱟᱱᱛᱟᱲ ᱫᱤᱥᱚᱢ!</div>
-      <svg class="divider" viewBox="0 0 400 30" aria-hidden="true"><g stroke="#fff" stroke-width="5" fill="none"><path d="M5 8H165M235 8H395M5 22H165M235 22H395"/><path d="M200 2L220 15L200 28L180 15Z"/></g></svg>
-      <svg class="dance" viewBox="0 0 520 120" aria-label="Santhali dance and drum illustration">
-        <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M55 54Q95 15 135 54T215 54T295 54T375 54T455 54"/><path d="M75 65L60 105M75 65L92 105M445 65L430 105M445 65L462 105"/></g>
-        <g class="person"><circle cx="75" cy="22" r="9"/><path d="M75 34L75 65L55 84M75 44L96 57L108 44" fill="none"/><circle cx="445" cy="22" r="9"/><path d="M445 34L445 65L465 84M445 44L424 57L412 44" fill="none"/></g>
-        <g class="redfill"><path d="M54 65L96 65L88 91L62 91Z"/><path d="M424 65L466 65L458 91L432 91Z"/><ellipse cx="115" cy="62" rx="22" ry="12"/><path d="M93 62Q115 78 137 62L132 85Q115 98 98 85Z"/><ellipse cx="405" cy="62" rx="22" ry="12"/><path d="M383 62Q405 78 427 62L422 85Q405 98 388 85Z"/></g>
-        <g fill="#fff" stroke="#fff" stroke-width="3"><circle cx="165" cy="27" r="8"/><circle cx="235" cy="27" r="8"/><circle cx="305" cy="27" r="8"/><circle cx="375" cy="27" r="8"/></g>
-        <g class="redfill"><path d="M145 48Q165 59 185 48L180 78Q165 91 150 78Z"/><path d="M215 48Q235 59 255 48L250 78Q235 91 220 78Z"/><path d="M285 48Q305 59 325 48L320 78Q305 91 290 78Z"/><path d="M355 48Q375 59 395 48L390 78Q375 91 360 78Z"/></g>
-        <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M165 36V45M235 36V45M305 36V45M375 36V45M165 78L155 105M165 78L175 105M235 78L225 105M235 78L245 105M305 78L295 105M305 78L315 105M375 78L365 105M375 78L385 105"/></g>
-      </svg>
-      <div class="name" id="previewName">Your Name</div>
-      <div class="script" id="previewScript">OL CHIKI</div>
-      <div class="credit">Created with MARANDI INFOTECH</div>
-    </div>
-  </section>
+
+<h2>MARANDI INFOTECH</h2>
+<p>Santhali Johar Greeting Creator</p>
+
+<div class="controls">
+  <h3>Create Your Johar Card</h3>
+
+  <input type="file" id="photo" accept="image/*"
+         onchange="uploadPhoto(event)">
+
+  <input type="text" id="username"
+         placeholder="Apna naam likhiye"
+         oninput="updateCard()">
+
+  <textarea id="greeting" rows="2"
+    placeholder="Apna Johar message likhiye"
+    oninput="updateCard()"></textarea>
+
+  <button onclick="downloadCard()">Download Greeting</button>
 </div>
+
+<div class="poster" id="poster">
+
+  <div class="side left">
+    ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆
+  </div>
+
+  <div class="side right">
+    ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆
+  </div>
+
+  <div class="inner">
+
+    <div class="decor">◇ ◆ ◇</div>
+
+    <div class="photo-frame">
+      <img id="preview"
+        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Crect width='100%25' height='100%25' fill='white'/%3E%3C/svg%3E"
+        alt="Your photo">
+    </div>
+
+    <div class="decor">◆ ◇ ◆</div>
+
+    <div class="banner">JOHAR!</div>
+
+    <div class="name" id="cardName">
+      Your Name
+    </div>
+
+    <div class="message" id="cardMessage">
+      ᱡᱚᱦᱟᱨ
+    </div>
+
+    <div class="decor">━━ ◇ ━━</div>
+
+    <div class="footer">
+      Created with MARANDI INFOTECH
+    </div>
+
+  </div>
+</div>
+
 <script>
-const photoInput=document.getElementById('photoInput');
-const previewPhoto=document.getElementById('previewPhoto');
-const nameInput=document.getElementById('nameInput');
-const messageInput=document.getElementById('messageInput');
-const scriptInput=document.getElementById('scriptInput');
-const statusEl=document.getElementById('status');
-document.getElementById('updateBtn').addEventListener('click',()=>{
- document.getElementById('previewName').textContent=nameInput.value||'Your Name';
- document.getElementById('previewMessage').textContent=messageInput.value;
- document.getElementById('previewScript').textContent=scriptInput.value;
- statusEl.textContent='Preview updated.';
-});
-photoInput.addEventListener('change',()=>{
- const file=photoInput.files&&photoInput.files[0];
- if(!file)return;
- if(!file.type.startsWith('image/')){statusEl.textContent='Please select an image file.';return;}
- const reader=new FileReader();
- reader.onload=()=>{previewPhoto.src=reader.result;statusEl.textContent='Photo selected. Preview updated.';};
- reader.readAsDataURL(file);
-});
-document.getElementById('clearBtn').addEventListener('click',()=>{
- photoInput.value='';previewPhoto.removeAttribute('src');
- nameInput.value='Your Name';messageInput.value='';scriptInput.value='OL CHIKI';
- document.getElementById('previewName').textContent='Your Name';
- document.getElementById('previewMessage').textContent='';
- document.getElementById('previewScript').textContent='OL CHIKI';
- statusEl.textContent='Cleared.';
-});
+function uploadPhoto(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+
+  const reader = new FileReader();
+
+  reader.onload = function(e) {
+    document.getElementById("preview").src = e.target.result;
+  };
+
+  reader.readAsDataURL(file);
+}
+
+function updateCard() {
+  const name = document.getElementById("username").value;
+  const message = document.getElementById("greeting").value;
+
+  document.getElementById("cardName").textContent =
+    name || "Your Name";
+
+  document.getElementById("cardMessage").textContent =
+    message || "ᱡᱚᱦᱟᱨ";
+}
+
+async function downloadCard() {
+  const poster = document.getElementById("poster");
+
+  if (!window.html2canvas) {
+    const script = document.createElement("script");
+    script.src =
+      "https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js";
+
+    script.onload = downloadCard;
+    document.body.appendChild(script);
+    return;
+  }
+
+  const canvas = await html2canvas(poster, {
+    scale: 3,
+    backgroundColor: "#050505"
+  });
+
+  const link = document.createElement("a");
+  link.download = "Santhali-Johar-Greeting.png";
+  link.href = canvas.toDataURL("image/png");
+  link.click();
+}
 </script>
+
 </body>
 </html>
