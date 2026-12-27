@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#050505">
+<title>Santhali Wishing Platform | MARANDI INFOTECH</title>
+<style>
+:root{--black:#050505;--red:#c91519;--red2:#8e090d;--white:#fff;--yellow:#ffd51b;--green:#35f000}
+*{box-sizing:border-box}body{margin:0;background:#050505;color:#f7f2e9;font-family:Arial,sans-serif;line-height:1.5}
+a{color:#d7e7d3}.top{padding:16px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #222;background:#080808}.brand{font-weight:800;letter-spacing:.5px}.brand span{color:#70b978}.top a{text-decoration:none}.wrap{max-width:1050px;margin:auto;padding:26px 16px 55px}.intro{text-align:center;margin:4px auto 24px}.eyebrow{color:#a8caa5;letter-spacing:2px;font-size:12px;text-transform:uppercase}.intro h1{font-size:clamp(28px,6vw,44px);line-height:1.12;margin:9px 0}.intro p{color:#c5c5c5;max-width:650px;margin:auto}.layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:20px;align-items:start}.panel{background:#111;border:1px solid #303030;border-radius:16px;padding:20px;box-shadow:0 12px 35px #0009}.panel h2{font-size:20px;margin:0 0 17px}.field{margin:0 0 14px}.field label{display:block;font-size:13px;color:#ddd;margin-bottom:6px}.field input,.field textarea,.field select{width:100%;border:1px solid #454545;background:#080808;color:#fff;border-radius:9px;padding:12px;font:inherit}.field textarea{min-height:100px;resize:vertical}.hint{font-size:12px;color:#aaa;margin-top:5px}.btn{border:0;border-radius:9px;padding:12px 17px;background:#c91d20;color:white;font-weight:700;font-size:14px;cursor:pointer}.btn.secondary{background:#252525;border:1px solid #555}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.status{font-size:12px;color:#a9d7a8;min-height:18px;margin-top:9px}
+.preview-wrap{display:flex;align-items:center;justify-content:center}.greeting{width:min(100%,470px);min-height:690px;position:relative;overflow:hidden;padding:24px 22px 20px;text-align:center;background:#020202;border:1px solid #171717;box-shadow:0 18px 50px #000b;display:flex;flex-direction:column;align-items:center}.corner{position:absolute;color:var(--green);font-size:clamp(27px,5vw,38px);line-height:1;font-weight:700;text-shadow:0 0 7px #19b800}.tl{top:18px;left:17px}.tr{top:18px;right:17px}.bl{bottom:18px;left:17px}.br{bottom:18px;right:17px}.portrait-ring{width:min(76%,310px);aspect-ratio:1;border-radius:50%;padding:10px;margin:8px auto 0;background:repeating-conic-gradient(from 0deg,#fff 0deg 5deg,#b80c10 5deg 12deg,#fff 12deg 15deg,#a8090d 15deg 22deg);box-shadow:0 0 0 5px #fff,0 0 0 11px #a20d10,0 0 0 14px #eee;position:relative;z-index:1}.photo{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;background:radial-gradient(circle,#273d22,#111);border:5px solid #a60d11}.photo-placeholder{display:flex;align-items:center;justify-content:center;color:#aaa;font-size:13px}.banner{position:relative;z-index:2;width:94%;margin:-3px auto 8px;padding:13px 12px 15px;background:linear-gradient(180deg,#e32220,#a90008);clip-path:polygon(3% 8%,10% 2%,17% 6%,25% 0,33% 5%,43% 1%,52% 5%,62% 0,72% 5%,82% 1%,91% 6%,98% 3%,96% 95%,88% 100%,78% 95%,68% 100%,58% 95%,48% 100%,38% 95%,28% 100%,18% 95%,8% 100%,2% 92%);color:#fff;font-family:Georgia,serif;font-size:clamp(35px,8vw,56px);font-weight:800;line-height:1.18;text-shadow:1px 2px #5c0000;overflow-wrap:anywhere}.leaf-row{width:90%;display:flex;justify-content:space-between;color:#ffd51b;font-size:36px;line-height:1;margin:0 auto}.message{white-space:pre-wrap;overflow-wrap:anywhere;font-size:clamp(20px,4.5vw,29px);line-height:1.3;color:var(--yellow);font-family:Georgia,serif;font-weight:700;margin:10px auto 12px;max-width:390px}.divider-mark{display:flex;align-items:center;gap:10px;width:75%;margin:2px auto 8px;color:#fff}.divider-mark:before,.divider-mark:after{content:'';height:5px;border-top:3px solid #fff;border-bottom:3px solid #fff;flex:1}.diamond{width:22px;height:22px;border:4px solid white;transform:rotate(45deg);flex:none}.dance{width:92%;height:auto;max-height:105px;margin:5px auto 0;display:block}.name{font-size:18px;color:#fff;font-weight:800;margin-top:7px;overflow-wrap:anywhere}.script{font-size:10px;color:#aaa;letter-spacing:2px;margin-top:5px}.note{font-size:10px;color:#aaa;margin-top:auto;padding-top:10px}.footer{text-align:center;color:#888;font-size:12px;margin-top:24px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.greeting{min-height:620px;padding:20px 15px 18px}.portrait-ring{width:min(72%,270px)}.top{gap:10px;flex-wrap:wrap}}
+
+/* Updated reference-inspired Johar card */
+.greeting{width:min(100%,500px);min-height:0;aspect-ratio:1/1.08;padding:22px 18px 18px;background:#000;border:0;box-shadow:0 18px 50px #000b;justify-content:flex-start}
+.corner{width:54px;height:54px;color:#39ff00;font-size:0;text-shadow:0 0 8px #2bff00}
+.corner:before{content:'✥';display:block;font-size:48px;line-height:54px;color:#39ff00;text-shadow:0 0 8px #2bff00}
+.tl{top:10px;left:10px}.tr{top:10px;right:10px}.bl{bottom:10px;left:10px}.br{bottom:10px;right:10px}
+.portrait-ring{width:min(70%,300px);padding:9px;margin:12px auto 0;background:repeating-conic-gradient(#fff 0deg 5deg,#b90b12 5deg 12deg);box-shadow:0 0 0 4px #fff,0 0 0 9px #a80910}
+.photo{border:5px solid #a60d11}
+.banner{width:90%;margin:12px auto 8px;padding:12px 8px 14px;background:linear-gradient(180deg,#f01818,#bd0008);font-family:Georgia,serif;font-size:clamp(38px,8vw,58px);clip-path:polygon(2% 8%,8% 2%,16% 7%,24% 0,33% 5%,42% 0,51% 5%,61% 0,71% 5%,81% 0,91% 6%,98% 2%,96% 95%,88% 100%,78% 95%,68% 100%,58% 95%,48% 100%,38% 95%,28% 100%,18% 95%,8% 100%,2% 92%)}
+.leaf-row{width:88%;font-size:38px;color:#ffd51b;margin:0 auto}
+.message{font-size:clamp(20px,4.5vw,30px);font-family:Georgia,serif;color:#ffd51b;margin:8px auto 8px}
+.divider-mark{width:68%;margin:2px auto 8px}
+.dance{width:88%;max-height:115px;margin:8px auto 0}
+.name{font-size:16px;margin-top:5px}
+.script{margin-top:3px}
+.note{font-size:10px;padding-top:8px}
+@media(max-width:760px){.greeting{width:100%;min-height:0;padding:18px 12px 14px}.portrait-ring{width:min(70%,260px)}.corner{width:42px;height:42px}.corner:before{font-size:38px;line-height:42px}}
+
+</style></head><body>
+<header class="top"><div class="brand">MARANDI <span>INFOTECH</span></div><a href="index.html">← Main Website</a></header>
+<main class="wrap"><section class="intro"><div class="eyebrow">Our culture • Our greetings • Our identity</div><h1>Santhali Wishing Platform</h1><p>Create a personal greeting with your photo, name and your own words. Your text will be shown exactly as you type it.</p></section>
+<div class="layout"><section class="panel"><h2>Create your greeting</h2>
+<div class="field"><label for="photo">Your photo</label><input id="photo" type="file" accept="image/*"><div class="hint">Choose a photo from your phone. It is previewed on this device.</div></div>
+<div class="field"><label for="person">Your name</label><input id="person" maxlength="60" placeholder="Type your name"></div>
+<div class="field"><label for="message">Greeting message</label><textarea id="message" maxlength="500" placeholder="Write your greeting in your own words..."></textarea><div class="hint">No automatic translation or spelling correction.</div></div>
+<div class="field"><label for="script">Writing script</label><select id="script"><option>Ol Chiki</option><option>Roman Santhali</option><option>Hindi</option><option>English</option></select></div>
+<div class="field"><label for="occasion">Greeting occasion</label><select id="occasion"><option>Johar!</option><option>General Greeting</option><option>Birthday</option><option>Festival</option><option>Congratulations</option><option>Thank You</option></select></div>
+<div class="actions"><button class="btn" id="update" type="button">Update preview</button><button class="btn secondary" id="reset" type="button">Clear</button></div><div class="status" id="status" aria-live="polite"></div>
+</section>
+<section class="panel"><h2>Greeting preview</h2><div class="preview-wrap"><article class="greeting" id="card">
+<span class="corner tl">✥</span><span class="corner tr">✥</span><span class="corner bl">✥</span><span class="corner br">✥</span>
+<div class="portrait-ring"><img class="photo photo-placeholder" id="photoPreview" alt="Your selected photo" src=""></div>
+<div class="banner" id="occasionText">JOHAR!</div>
+<div class="leaf-row" aria-hidden="true"><span>❧</span><span>❧</span></div>
+<div class="message" id="messagePreview">ᱡᱚᱦᱟᱨ ᱟᱨ ᱥᱟᱹᱜᱩᱱ!</div>
+<div class="divider-mark"><span class="diamond"></span></div>
+<svg class="dance" viewBox="0 0 420 100" role="img" aria-label="Santhali folk dancers and drummers">
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M35 35 Q70 65 105 35 T175 35 T245 35 T315 35 T385 35"/>
+<g transform="translate(28 8)"><circle cx="0" cy="10" r="7" fill="#fff"/><path d="M0 20 L0 52 M0 30 L-18 43 M0 30 L18 42 M0 52 L-12 75 M0 52 L13 75"/></g>
+<g transform="translate(392 8)"><circle cx="0" cy="10" r="7" fill="#fff"/><path d="M0 20 L0 52 M0 30 L-18 42 M0 30 L18 43 M0 52 L-12 75 M0 52 L13 75"/></g>
+<g transform="translate(92 14)"><circle cy="8" r="7" fill="#fff"/><path d="M0 17 L0 43 M0 25 L-20 32 M0 25 L20 32 M0 43 L-12 67 M0 43 L12 67"/></g>
+<g transform="translate(150 14)"><circle cy="8" r="7" fill="#fff"/><path d="M0 17 L0 43 M0 25 L-20 32 M0 25 L20 32 M0 43 L-12 67 M0 43 L12 67"/></g>
+<g transform="translate(208 14)"><circle cy="8" r="7" fill="#fff"/><path d="M0 17 L0 43 M0 25 L-20 32 M0 25 L20 32 M0 43 L-12 67 M0 43 L12 67"/></g>
+<g transform="translate(266 14)"><circle cy="8" r="7" fill="#fff"/><path d="M0 17 L0 43 M0 25 L-20 32 M0 25 L20 32 M0 43 L-12 67 M0 43 L12 67"/></g>
+<g transform="translate(324 14)"><circle cy="8" r="7" fill="#fff"/><path d="M0 17 L0 43 M0 25 L-20 32 M0 25 L20 32 M0 43 L-12 67 M0 43 L12 67"/></g>
+</g><g fill="#df171c" stroke="#fff" stroke-width="2"><path d="M72 40 Q92 55 112 40 L108 64 Q92 76 76 64Z"/><path d="M130 40 Q150 55 170 40 L166 64 Q150 76 134 64Z"/><path d="M188 40 Q208 55 228 40 L224 64 Q208 76 192 64Z"/><path d="M246 40 Q266 55 286 40 L282 64 Q266 76 250 64Z"/><path d="M304 40 Q324 55 344 40 L340 64 Q324 76 308 64Z"/></g>
+<g fill="#fff" stroke="#df171c" stroke-width="3"><ellipse cx="27" cy="48" rx="18" ry="9"/><ellipse cx="393" cy="48" rx="18" ry="9"/></g><path d="M18 50 L8 68 M36 50 L46 68 M402 50 L412 68 M384 50 L374 68" stroke="#fff" stroke-width="4"/>
+</svg>
+<div class="name" id="namePreview">Your Name</div><div class="script" id="scriptPreview">OL CHIKI</div><div class="note">Created with MARANDI INFOTECH</div>
+</article></div></section></div><div class="footer">© 2026 MARANDI INFOTECH • Santhali Wishing Platform</div></main>
+<script>
+const $=id=>document.getElementById(id);let photoUrl='';
+function update(){ $('namePreview').textContent=$('person').value || 'Your Name';$('messagePreview').textContent=$('message').value || 'ᱡᱚᱦᱟᱨ ᱟᱨ ᱥᱟᱹᱜᱩᱱ!';$('scriptPreview').textContent=$('script').value.toUpperCase();$('occasionText').textContent=$('occasion').value.toUpperCase();$('status').textContent='Preview updated.'; }
+$('update').addEventListener('click',update);
+$('photo').addEventListener('change',e=>{const f=e.target.files&&e.target.files[0];if(!f)return;if(!f.type.startsWith('image/')){$('status').textContent='Please choose an image file.';return;}if(photoUrl)URL.revokeObjectURL(photoUrl);photoUrl=URL.createObjectURL(f);$('photoPreview').src=photoUrl;$('photoPreview').classList.remove('photo-placeholder');$('status').textContent='Photo selected. Preview updated.';});
+$('reset').addEventListener('click',()=>{$('person').value='';$('message').value='';$('photo').value='';$('script').value='Ol Chiki';$('occasion').value='Johar!';if(photoUrl){URL.revokeObjectURL(photoUrl);photoUrl='';}$('photoPreview').removeAttribute('src');$('photoPreview').classList.add('photo-placeholder');update();$('status').textContent='Form cleared.';});
+['person','message','script','occasion'].forEach(id=>$(id).addEventListener('input',update));update();
+</script></body></html>
